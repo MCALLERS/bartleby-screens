@@ -1,0 +1,43 @@
+# ── dev-setup default .gitignore ──
+# iCloud vault link + secrets (live in iCloud Drive/ProjectVault/<name>/)
+/vault
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Machine-specific installs (re-create with npm install / pip install)
+node_modules/
+.venv/
+venv/
+__pycache__/
+.venvs/
+.next/
+dist/
+build/
+out/
+.cache/
+.wrangler/
+.vercel/
+
+# Media & large binaries → put them in vault/media/
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aif
+*.aiff
+*.psd
+*.zip
+*.prores
+
+# Claude Code's scratch checkouts (each Mac has its own)
+.claude/worktrees/
+
+# OS / editor noise
+.DS_Store
+*.log
